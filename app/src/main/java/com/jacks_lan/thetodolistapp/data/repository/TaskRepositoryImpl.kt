@@ -1,8 +1,8 @@
-package com.jacks_lan.thetodolistapp.domain.repository
+package com.jacks_lan.thetodolistapp.data.repository
 
 import com.jacks_lan.thetodolistapp.data.local.dao.TaskDao
 import com.jacks_lan.thetodolistapp.data.local.entity.TaskItemEntity
-import com.jacks_lan.thetodolistapp.data.repository.TaskRepository
+import com.jacks_lan.thetodolistapp.domain.repository.TaskRepository
 import kotlinx.coroutines.flow.Flow
 import javax.inject.Inject
 

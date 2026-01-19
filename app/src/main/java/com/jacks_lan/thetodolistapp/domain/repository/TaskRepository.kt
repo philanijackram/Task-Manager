@@ -1,4 +1,4 @@
-package com.jacks_lan.thetodolistapp.data.repository
+package com.jacks_lan.thetodolistapp.domain.repository
 
 import com.jacks_lan.thetodolistapp.data.local.entity.TaskItemEntity
 import kotlinx.coroutines.flow.Flow

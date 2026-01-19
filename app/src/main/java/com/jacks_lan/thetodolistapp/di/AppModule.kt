@@ -4,8 +4,8 @@ import android.app.Application
 import androidx.room.Room
 import com.jacks_lan.thetodolistapp.data.local.AppDataBase
 import com.jacks_lan.thetodolistapp.data.local.dao.TaskDao
-import com.jacks_lan.thetodolistapp.data.repository.TaskRepository
-import com.jacks_lan.thetodolistapp.domain.repository.TaskRepositoryImpl
+import com.jacks_lan.thetodolistapp.domain.repository.TaskRepository
+import com.jacks_lan.thetodolistapp.data.repository.TaskRepositoryImpl
 import com.jacks_lan.thetodolistapp.domain.use_case.CreateTaskUseCase
 import com.jacks_lan.thetodolistapp.domain.use_case.DeleteTaskUseCase
 import com.jacks_lan.thetodolistapp.domain.use_case.GetAllTasksUseCase
