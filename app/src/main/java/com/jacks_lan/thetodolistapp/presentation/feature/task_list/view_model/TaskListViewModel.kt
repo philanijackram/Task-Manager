@@ -22,15 +22,10 @@ class TaskListViewModel @Inject constructor(
     private val getAllTasksUseCase: GetAllTasksUseCase,
     private val deleteTaskUseCase: DeleteTaskUseCase,
 ) : ViewModel() {
-
-
     var uiState by mutableStateOf(TaskListUiState())
         private set
-
-    //Effect
     private val _effect = MutableSharedFlow<TaskListEffect>()
     val effect = _effect.asSharedFlow()
-
 
     init {
         onEvent(TaskListEvent.LoadTasks)
